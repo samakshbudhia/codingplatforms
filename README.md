@@ -6,15 +6,15 @@
 
 | Total Problems | Topics |
 |---|---|
-| 6 | 5 |
+| 7 | 5 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [brute force](#brute-force) (1)
-- [implementation](#implementation) (4)
-- [math](#math) (3)
+- [implementation](#implementation) (5)
+- [math](#math) (4)
 - [sortings](#sortings) (2)
 - [strings](#strings) (2)
 
@@ -32,6 +32,7 @@
 |---|---------|------------|----------|
 | 96A | [Football](https://codeforces.com/contest/96/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/samakshbudhia/codingplatforms/blob/HEAD/96/A%20-%20Football/solution.cpp) |
 | 486A | [Calculating Function](https://codeforces.com/contest/486/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/samakshbudhia/codingplatforms/blob/HEAD/486/A%20-%20Calculating%20Function/solution.cpp) |
+| 1433A | [Boring Apartments](https://codeforces.com/contest/1433/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/samakshbudhia/codingplatforms/blob/HEAD/1433/A%20-%20Boring%20Apartments/solution.cpp) |
 | 1703A | [YES or YES?](https://codeforces.com/contest/1703/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/samakshbudhia/codingplatforms/blob/HEAD/1703/A%20-%20YES%20or%20YES%3F/solution.cpp) |
 | 1760A | [Medium Number](https://codeforces.com/contest/1760/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/samakshbudhia/codingplatforms/blob/HEAD/1760/A%20-%20Medium%20Number/solution.cpp) |
 
@@ -41,6 +42,7 @@
 |---|---------|------------|----------|
 | 486A | [Calculating Function](https://codeforces.com/contest/486/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/samakshbudhia/codingplatforms/blob/HEAD/486/A%20-%20Calculating%20Function/solution.cpp) |
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/samakshbudhia/codingplatforms/blob/HEAD/617/A%20-%20Elephant/solution.cpp) |
+| 1433A | [Boring Apartments](https://codeforces.com/contest/1433/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/samakshbudhia/codingplatforms/blob/HEAD/1433/A%20-%20Boring%20Apartments/solution.cpp) |
 | 2167A | [Square?](https://codeforces.com/contest/2167/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/samakshbudhia/codingplatforms/blob/HEAD/2167/A%20-%20Square%3F/solution.cpp) |
 
 ### sortings
