@@ -1,17 +1,16 @@
-<h2><a href="https://codeforces.com/contest/1669/problem/A" target="_blank" rel="noopener noreferrer">1669A — Division?</a></h2>
-
-| | |
-|---|---|
-| **Difficulty** | 800 |
-| **Language** | C++23 (GCC 14-64, msys2) |
-| **Verdict** | ✅ Accepted |
-| **Problem Link** | [Codeforces 1669A](https://codeforces.com/contest/1669/problem/A) |
-
-## Topics
-`implementation`
-
----
-
-## Problem Statement
-
-<noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript>
+#include <bits/stdc++.h>
+using namespace std;
+ 
+int main() {
+    int t;
+    cin>>t;
+    for (int i=1;i<=t;i++)
+    {
+        int r;
+        cin>>r;
+        if(r>=1900)cout<<"Division 1"<<endl;
+        else if(r>=1600)cout<<"Division 2"<<endl;
+        else if(r>=1400)cout<<"Division 3"<<endl;
+        else cout<<"Division 4"<<endl;
+    }
+}
